@@ -1,0 +1,38 @@
+---
+title: "Does traffic enforcement make LA streets safer?"
+pubDate: "May 15 2025"
+heroImageCredit: ""
+heroImage: "/images/sb79/prop_rev_2.jpeg"
+description: ""
+authors: ""
+published: false
+
+---
+
+import BivariateMap from '../../post_components/enforcement/BivariateMap.jsx';
+import BivariateScatter from '../../post_components/enforcement/BivariateScatter.jsx';
+
+
+Between 2019 and 2021, the City of LA conducted a massive natural experiment in traffic stop effectiveness. Moving violation stops halved, falling 52% from 336,906 to 162,655.
+
+This did not come from a single policy change, but instead a combination of factors including: new state mandated reporting rules, advocacy around pretextual stops, accelerated officer retirement, lockdown, and the George Floyd protests.
+
+<img src="/images/stops/stop_types.png"/>
+<p class="subtitle">Traffic stops break down into overlapping categories. Of the 2.6 million stops LAPD made from 2019&ndash;2025, 1.4 million were moving-violation stops and 1.1 million were safety-related stops &mdash; the categories referenced throughout this analysis.</p>
+
+<img src="/images/stops/stop_change.png"/>
+<p class="subtitle">Moving-violation stops and KSI crashes, both indexed to 2019 = 100. Stops fell by more than half and never recovered, while KSI crashes dipped in 2020 before climbing back above their 2019 level.</p>
+
+<img src="/images/stops/stops-ksi.png"/>
+<p class="subtitle">Extending the picture back to 2017 and splitting stops into their component categories: all traffic stops fell 62.9% and safety-related stops fell 48.5% from 2019&ndash;2025, while KSI crashes rose 29.9% over the same period.</p>
+
+## Reporting District Level Analysis
+<BivariateMap granularity="rd" client:load />
+
+<BivariateScatter granularity="rd" client:load />
+
+## Precinct Level Analysis
+
+<BivariateMap granularity="precinct" client:load />
+
+<BivariateScatter granularity="precinct" client:load />

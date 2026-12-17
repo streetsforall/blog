@@ -1,0 +1,104 @@
+{
+  "baseline_window": {
+    "start": "2018-07-01",
+    "end": "2019-12-31",
+    "years": 1.5
+  },
+  "post_window": {
+    "start": "2022-01-01",
+    "end": "2025-12-31",
+    "years": 4
+  },
+  "top_10_stop_types": [
+    {
+      "offense": "22350 VC UNSAFE SPEED:PREVAIL COND",
+      "label": "Unsafe speed for conditions",
+      "category": "speed",
+      "baseline_sum": 70529,
+      "post_sum": 167079,
+      "baseline_annualized": 47019.3,
+      "post_annualized": 41769.8
+    },
+    {
+      "offense": "22450(A) VC FAIL STOP VEH:XWALK/ETC",
+      "label": "Failure to stop for a pedestrian at a crosswalk",
+      "category": "signals & stop signs",
+      "baseline_sum": 35496,
+      "post_sum": 90455,
+      "baseline_annualized": 23664.0,
+      "post_annualized": 22613.8
+    },
+    {
+      "offense": "23123.5 VC NO HND HLD DEVICE W/DRIVE (incl. recoded 23123.5(A))",
+      "label": "Using a hand-held device while driving",
+      "category": "phone / distraction",
+      "baseline_sum": 37691,
+      "post_sum": 62938,
+      "baseline_annualized": 25127.3,
+      "post_annualized": 15734.5
+    },
+    {
+      "offense": "22101(D) VC FAIL TO OBEY TURN SIGNS",
+      "label": "Failure to obey turn signs",
+      "category": "turns / u-turns / signaling",
+      "baseline_sum": 28357,
+      "post_sum": 32520,
+      "baseline_annualized": 18904.7,
+      "post_annualized": 8130.0
+    },
+    {
+      "offense": "21453(A) VC FAIL STOP LINE/ETC AT RED",
+      "label": "Failure to stop at a red light or stop line",
+      "category": "signals & stop signs",
+      "baseline_sum": 14491,
+      "post_sum": 33662,
+      "baseline_annualized": 9660.7,
+      "post_annualized": 8415.5
+    },
+    {
+      "offense": "23123(A) VC USE CELLPH W/DRIV W/O HFD",
+      "label": "Using a cell phone while driving without a hands-free device",
+      "category": "phone / distraction",
+      "baseline_sum": 22616,
+      "post_sum": 15535,
+      "baseline_annualized": 15077.3,
+      "post_annualized": 3883.8
+    },
+    {
+      "offense": "21658(A) VC UNSAFE LANE CHANGE/ETC",
+      "label": "Unsafe lane change",
+      "category": "lane / passing / following / impeding",
+      "baseline_sum": 7645,
+      "post_sum": 15572,
+      "baseline_annualized": 5096.7,
+      "post_annualized": 3893.0
+    },
+    {
+      "offense": "22107 VC UNSAF TURN &/OR NO SIGNAL",
+      "label": "Unsafe turn or failure to signal",
+      "category": "turns / u-turns / signaling",
+      "baseline_sum": 5564,
+      "post_sum": 12996,
+      "baseline_annualized": 3709.3,
+      "post_annualized": 3249.0
+    },
+    {
+      "offense": "22102 VC ILEGAL UTURN:BUS DIST/ETC",
+      "label": "Illegal U-turn in a business district",
+      "category": "turns / u-turns / signaling",
+      "baseline_sum": 7406,
+      "post_sum": 7006,
+      "baseline_annualized": 4937.3,
+      "post_annualized": 1751.5
+    },
+    {
+      "offense": "27315 VC SEATBELT VIOLATION",
+      "label": "Seatbelt violation",
+      "category": "seatbelt",
+      "baseline_sum": 9932,
+      "post_sum": 2571,
+      "baseline_annualized": 6621.3,
+      "post_annualized": 642.8
+    }
+  ]
+}
