@@ -1,0 +1,93 @@
+---
+title: "In Los Angeles, only 17% of people live near a safe place to bike. In San Francisco that number is 60%."
+pubDate: "Dec 18 2026"
+heroImageCredit: ""
+heroImage: "/images/bike_networks/sf_bike_head.jpg"
+description: "We've built a dashboard to monitor and track existing and future safe bicycle facilities in Los Angeles and San Francisco."
+authors: "Lead development by Isaac Gadinsky  \n \n Additional development by Jonathan Chue, Anthony Salazar, and Josh Vredevoogd \n \n Written by Robin Pam, Josh Vredevoogd, and Jonathan Chue"
+published: true
+
+---
+import { Image } from 'astro:assets';
+
+**We are excited to announce the SFA [All Ages Bike Network Dashboard](https://data.streetsforall.org/projects/bike-lanes).**
+
+This tool was built by the Data/Dev team to monitor and track existing and future All Ages and Abilities bicycle facilities in Los Angeles and San Francisco. It's a response to the ongoing challenge for both branches of SFA to track and communicate where existing and planned high quality bike facilities are installed, and where there still may be gaps. This is especially true for upcoming projects that may be in development by various bureaus, departments, or even separate government agencies. We aim to maintain an accurate source of truth for all these projects. 
+
+Beyond being a bike project dashboard, we set out to create accurate benchmarks that advocates and policymakers can reference (You can't fix what you can't measure!). Both cities have set ambitious goals to connect a majority of residents together with safe places to bike, but have failed to implement that vision at scale. 
+
+
+<b  class="highlights">
+1. LA and SF have failed to implement safe bike infrastructure in their densest neighborhoods, which stunts network effectiveness. Both cities need to go much further prioritizing population density in bike project planning. 
+2. In San Francisco, despite reasonable bike infrastructure coverage, there are key gaps that make safe trips impossible. With a handful of connections SF can equal the connectivity of the best biking cities in North America. 
+3. In Los Angeles, over three million people (83%) do not have access to a safe place to bike. There is such a shortage of safe bike facilities LADOT should prioritize coverage volume over gap closures.
+4. Los Angeles is the only major city we looked at without an active ‘Neighborhood Greenway’ program equivalent. This is likely the quickest way to expand All Ages bike coverage. 
+</b>
+
+<img src="/images/bike_networks/all_cities_bike_routes_1.jpg" alt="Maps comparing All Ages and Abilities bike networks at the same scale. Los Angeles: 1.1% connectivity, 17.2% coverage. New York: 28.7%, 50.1%. Chicago: 21.3%, 48.5%. Seattle: 49.8%, 71.3%. Montreal: 38.2%, 71.6%. San Francisco: 19.5%, 59.8%. Vancouver: 85.4%, 92.3%. Paris: 99.8%, 99.9%."/>
+<p class="subtitle">Connectivity and Coverage benchmarked for a few peer cities. <a href="/images/bike_networks/all_cities_bike_routes_1.jpg" target="_blank">Click here for a larger preview.</a></p>
+
+## How do you define an ‘All Ages and Abilities Facility’?
+
+All Ages and Abilities bike infrastructure is useful when measuring the ‘bikeability’ of a city. It shows who is likely to bike, and for what kinds of trips. [Research from Transportation Alternatives](https://transalt.org/press-releases/research-reveals-bike-ridership-for-nyc-women-rises-with-protected-bike-lane-access-at-a-much-higher-rate-than-men-advocates-call-for-connected-bike-network-to-achieve-gender-parity) shows that areas with the most women who bike to work have nearly six times as much protected bike lane access as those with the fewest.
+
+‘All Ages Facilities’ are defined in detail in this [NACTO document](https://nacto.org/wp-content/uploads/NACTO_Designing-for-All-Ages-Abilities.pdf), but in short, think of a street you could ride with a child or a grandparent. These facilities can be broken down into:
+- Any off-street bike paths (Class I)
+- Any protected bike lanes where riders are separated from automobile traffic (Class IV)
+- Shared streets with low speeds and traffic volume
+
+Shared streets were the most challenging to accurately present and a common failure point for other bike mapping tools. Google Maps and others present sharrows on fast-moving streets as equal (or even preferable) to quiet neighborhood streets with no bike infrastructure. This is especially true in LA, where LADOT makes no public data distinction between a Class III neighborhood route and a Class III speeding car sewer. This is inaccurate, irresponsible, and dangerous.
+
+<img src="/images/bike_networks/franklin_sharrow.jpeg" alt="A sharrow painted in the travel lane of a busy multi-lane street, with cars driving alongside and parked at the curb"/>
+<p class="subtitle">This is not an All Ages and Abilities Facility (Franklin Ave in Los Angeles).</p>
+
+Streets For All San Francisco made the decision to include [SF’s Slow Street program](https://www.sfmta.com/projects/slow-streets-program) in the All Ages network. Despite a range of effectiveness, these streets have measurable goals for vehicle volumes of 1,000 per day or less and vehicle speeds of 15 mph or less and include various physical treatments to meet those benchmarks. SFMTA is continuing to improve these routes with additional traffic calming.
+
+Los Angeles’s own Slow Street Program contains no such commitment. Its physical infrastructure and signage are much easier to ignore and the project's website is [no longer available](https://ladotparking.org/coronavirus/apply-slow-street-your-neighborhood). A [study from UCLA](https://escholarship.org/content/qt10g54017/qt10g54017.pdf?v=lg) found drivers barely changed behavior after LA’s permanent slow street installation. The program is clearly under-resourced and ineffective.
+
+We will continue to monitor neighborhood street improvements, especially those emerging from LADOT’s stress-free connections program to see if they meet the definition of an ‘All Ages Facility’.
+
+## Benchmarking Networks
+
+One challenge for this project was assigning a measure of bike lane completion to LA and SF that actually meant something. We include a number of charts including lane miles completed per year, lane miles by project status, and the percent of overall citywide lane miles that include an all ages facility.
+
+However, we felt these told an incomplete story about the safety and need of the respective networks. 100 miles of planned lanes sounds like a ton, isn’t that great? But are they going where they are most needed? How many miles are needed in total? We circled this final question for a while before settling on a couple benchmarks that we believe make sense.
+
+<img src="/images/bike_networks/la_coverage.jpeg" alt="Map of LA's Westside with bike facilities shown as lines, each surrounded by a shaded coverage area"/>
+<p class="subtitle">Los Angeles existing and pipeline bike coverage on part of the Westside. Green = Existing, Blue = Construction, Purple = In Planning, Yellow = Stalled. </p>
+
+**Coverage is the percentage of residents who live within ¼ mile of an all ages facility.**<br/>
+This is simple to understand, and something that both cities lay out a version of as an explicit goal. For LA the 2035 Mobility Plan says “Ensure that 90% of all households have access within one-half mile to high quality bicycling\* facilities by 2035.” San Francisco goes further, with their 2026 North Star Bike Network aiming to put all residents within a quarter mile of All Ages and Abilities bikeway facilities. We decided to use this second, more ambitious goal as our shared benchmark.
+
+<img src="/images/bike_networks/sf_connectivity.jpeg" alt="Map of San Francisco with All Ages bike facilities in green and census tracts shaded by connectivity, strongest in the northeast and weakest in the south and west"/>
+<p class="subtitle">Map of Connectivity in part of San Francisco. Note the lack of east-west and north-south connections.</p>
+
+**Connectivity is the percentage of short (under 5 mile) trips possible on or within ¼ mile of an all ages facility.**<br/>
+A ‘bikeable city’ can’t just have islands of safe infrastructure, but safely get people to where they want to go. We iterated on this idea for a while, and looked at how other researchers have tried to measure network connectivity. Namely low-stress network connectivity research in San Jose ([Mekuria, Furth & Nixon, 2012](https://rosap.ntl.bts.gov/view/dot/24453)) and the [PeopleForBikes Bicycle Network Analysis](https://bna.peopleforbikes.org/cities/United%20States/California/Los%20Angeles). 
+
+While the PeopleForBikes analysis does a good job of outputting a single number that represents bike network quality, we didn’t feel like it communicated gaps and needs well for potential policymakers. The Mekuria, Furth & Nixon paper however had a number of interesting ideas, especially around network ‘islands’. Our methodology simplified many of their ideas, seeding trips with population, and then using a generous line segment buffer (¼ mi) to establish connectivity.
+
+**Gaps are segments under 2 miles long that increase connectivity.**<br/>
+We wanted to show policymakers how closing a few quick gaps significantly improves the network effectiveness of both cities. Gaps are short projects with outsized positive outcomes. In San Francisco, closing gaps leads to the network connectivity more than doubling to over 50%.
+
+In Los Angeles, we found that gaps do help build a network, but existing coverage is so low that it only tells part of the story. Just closing gaps left enormous parts of the City without infrastructure including the Crenshaw corridor, much of Mid City, and nearly the entire Valley. Because of this our advice to LA policymakers is to focus on accelerating coverage to put more people within easy reach of safe places to bike. This is especially true on major dense corridors like Van Nuys, Vermont, and MLK.
+
+## Data Upkeep and Methodology
+
+Neither Los Angeles nor San Francisco keeps a single point of truth about upcoming projects. In Los Angeles, different departments sometimes did not even have insight into each other's ongoing projects. We consider our ‘Pipeline’ dataset a ‘point of truth’ that can be used by advocates and public sector employees alike. This dataset is hosted in a shareable table, including manually drawn geometries. This makes it easy for non-developers in Streets For All to add or update projects.
+
+The ‘existing’ bike lane datasets come from each city’s respective public repos. We update those automatically monthly and manually if we notice something out of date.
+
+Each time the dataset for existing or pipeline projects is updated we re-run all network and connectivity calculations. This is done by splitting each census tract into pieces based on proximity (within a quarter-mile) to protected bikeways, and tagging them by the status (complete, construction, planning, or stalled) of the nearest lane. The covered population is calculated as the pro-rated share of the tract that is "covered". Tract population counts are taken from the 2020 census.
+
+<img src="/images/bike_networks/example_tract.jpg" alt="Example census tract with a 5 mile trip radius, showing connected, unconnected, and unreachable trip ends. Existing connectivity is 5.6% and pipeline connectivity is 25.6%."/>
+<p class="subtitle">An example census tract in DTLA and its connectivity metrics.</p>
+
+For connectivity, we recalculate trip connectivity from each census tract. We seed hypothetical trip starts and ends based on tract population data then see how many of those trips can be linked together safely on All Ages facilities. The total tract connectivity is the percentage of reachable points.
+
+
+## Future Plans
+
+We’re already planning a couple V2 features for this dashboard including a ‘playground’ feature where users can draw potential bike lanes, and then see in real time how that changes the citywide network data. We are also planning on adding official planned networks including LA’s 2035 Mobility Plan and San Francisco’s North Star network.
+
+Have a suggestion? [Fill out this form.](https://docs.google.com/forms/d/e/1FAIpQLScpHTWolH7PpjZnBXWgV76iFNKhtGlxbzAjWEU-lV3KCRVrWg/viewform)
