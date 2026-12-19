@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import bikeLanesImg from '../../assets/bike-lanes.png';
 
 interface Project {
   title: string;
@@ -10,15 +11,17 @@ interface Project {
 
 const projects: Project[] = [
   {
-    title: 'Bike and Roll Network Tracker',
+    title: 'All Ages Bike Network Tracker',
+    image: bikeLanesImg.src,
     description:
-      'A dashboard that displays the progress of bicycle infrastructure projects',
+      'A tool to monitor and track existing and future All Ages and Abilities bicycle facilities in Los Angeles and San Francisco',
     url: 'https://data.streetsforall.org/projects/bike-lanes',
   },
   {
     title: 'Metro Ridership Dashboard',
+    image: '/images/ridership/dashboard.jpg',
     description:
-      'A client-side dashboard for exploring LA Metro bus and rail ridership over time',
+      'A dashboard for exploring, visualizing, and comparing LA Metro bus and rail ridership over time',
     url: 'https://data.streetsforall.org/projects/ridership',
   },
 ];
@@ -59,6 +62,7 @@ const projects: Project[] = [
 
   .card .caption {
     border-top: 3px solid var(--black);
+    margin-top: 0.25rem;
     padding: 0.25rem 0;
   }
 
